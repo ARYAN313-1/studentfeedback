@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Feedback</title>
+  <style>
+    body { font-family: sans-serif; padding: 40px; background: #fafafa; }
+    .feedback { background: white; padding: 20px; margin: 10px 0; border-radius: 8px; box-shadow: 0 0 5px #ccc; }
+  </style>
+</head>
+<body>
+  <h1>📋 Submitted Feedbacks</h1>
+  {% for fb in feedbacks %}
+    <div class="feedback">
+      <h3>{{ fb.name }} ({{ fb.email }})</h3>
+      <p>⭐ Rating: {{ fb.rating }}</p>
+      <p>{{ fb.message }}</p>
+    </div>
+  {% endfor %}
+</body>
+</html>
